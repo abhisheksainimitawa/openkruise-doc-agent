@@ -159,21 +159,6 @@ doc-agent-poc/
 └── .env.example
 ```
 
----
-
-## How It Maps to the LFX Mentorship
-
-This PoC directly implements the deliverables described in [CNCF — OpenKruise: Build Document Agent for OpenKruise Website (issue #316)](https://github.com/openkruise/openkruise.io/issues/316):
-
-| LFX Deliverable | This PoC |
-|---|---|
-| Identify documentation gaps across OpenKruise repos | `gap_detector.py` — semantic search + LLM evaluation |
-| Generate draft documentation for undocumented features | `drafter.py` — Gemini generates ready-to-review markdown |
-| Integrate with OpenKruise website workflow | `github_issues.py` — opens issues in openkruise/openkruise.io |
-| Automate the doc review pipeline | `main.py` — single CLI command runs everything |
-| Multi-repo support | Scans rollouts, agents, kruise-game in one run |
-
----
 
 ## Real Gaps Found
 
@@ -202,4 +187,3 @@ This is a PoC — not production code. If you're a maintainer and want to discus
 ## Author
 
 **Abhishek Saini** ([@abhisheksainimitawa](https://github.com/abhisheksainimitawa))  
-LFX Mentorship 2026 Term 2 applicant — CNCF OpenKruise

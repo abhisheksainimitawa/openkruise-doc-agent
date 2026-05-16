@@ -1,0 +1,6 @@
+.env
+store/
+__pycache__/
+*.pkl
+*.pyc
+.DS_Store

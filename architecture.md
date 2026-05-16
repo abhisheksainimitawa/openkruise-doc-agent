@@ -268,16 +268,4 @@ doc-agent-poc/
 2. **Multi-repo** — scans all OpenKruise sub-projects in one run, not just the website repo
 3. **Generates drafts, not just findings** — maintainers get ready-to-merge markdown, not just a list of problems
 4. **PR-aware** — can comment on PRs at merge time, closing the doc feedback loop at the source
-5. **Directly maps to LFX deliverables** — the mentorship asks for a Document Agent; this is a working implementation of exactly that
-
----
-
-## Mapping to LFX Mentorship Deliverables
-
-| LFX Deliverable | PoC Component |
-|---|---|
-| Identify documentation gaps across OpenKruise repos | Gap Detector + Doc Scorer |
-| Generate draft documentation for undocumented features | Draft Generator |
-| Integrate with OpenKruise website workflow | GitHub Issues + PR Comment Bot |
-| Automate the doc review pipeline | GitHub Actions workflows |
-| Refreshed documentation on openkruise.io | Output of Draft Generator → PRs to website repo |
+5. **Closes the loop at the source** — PR-aware mode catches gaps the moment code ships, not months later

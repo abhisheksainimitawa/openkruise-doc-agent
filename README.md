@@ -1,8 +1,12 @@
-# OpenKruise Doc Agent — PoC
+# OpenKruise Doc Agent
 
-A working proof-of-concept of an automated documentation gap detector and draft generator for the [OpenKruise](https://openkruise.io) ecosystem.
+An automated documentation gap detector and draft generator for the [OpenKruise](https://openkruise.io) ecosystem.
 
-Built as part of the LFX Mentorship 2026 Term 2 application for **CNCF — OpenKruise: Build Document Agent for OpenKruise Website**.
+## The Problem
+
+OpenKruise maintains multiple active sub-project repos (`kruise`, `rollouts`, `agents`, `kruise-game`). Features ship continuously but documentation lags behind — API types get added, enums go undocumented, and new CRD fields have no field reference. There is currently no automated way to catch this before it reaches users.
+
+This tool solves that by continuously scanning the codebase, comparing it against the documentation site, and surfacing gaps — with draft documentation already written.
 
 ---
 
@@ -180,7 +184,7 @@ See [`sample_output/gap_report.md`](sample_output/gap_report.md) for the full re
 
 ## Contributing
 
-This is a PoC — not production code. If you're a maintainer and want to discuss integrating this into the OpenKruise CI pipeline, please open an issue.
+This is an early-stage tool. If you're a maintainer and want to discuss integrating this into the OpenKruise CI pipeline, please open an issue.
 
 ---
 
